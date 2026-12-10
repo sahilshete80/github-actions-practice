@@ -1,0 +1,17 @@
+#Workflows
+name: Hello
+
+#On tells when the workflows should run 
+on:
+   workflow_dispatch: 
+
+#jobs
+jobs: 
+  say-hello:
+    runs-on: ubuntu-latest
+   steps:
+    - name: Say hello to everyone
+      run: echo "Hello dosto"
+#Steps
+
+#Actions
